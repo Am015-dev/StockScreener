@@ -1,0 +1,25 @@
+{
+ "ran_at": 1798369208.912071,
+ "preset": "wide-net",
+ "universe": 400,
+ "scanned": 382,
+ "real": {
+  "n": 3106,
+  "avg_r": 0.07,
+  "win_rate_pct": 43,
+  "profit_factor": 1.12
+ },
+ "null": {
+  "runs": 25,
+  "mean_avg_r": 0.0716,
+  "sd_avg_r": 0.02633,
+  "mean_win_rate": 61.3,
+  "mean_pf": 1.234,
+  "mean_trades": 3555,
+  "entry_rate": 0.028339416058394164
+ },
+ "z": -0.061,
+ "p_value": 0.6538,
+ "signal_alive": false,
+ "verdict": "the signal carries no information a coin flip does not"
+}
